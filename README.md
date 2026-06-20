@@ -358,17 +358,3 @@ I now understand how:
 - **Real agents** build persistent state instead of starting fresh each time
 
 ---
-
-## My Learning Journey
-
-I'm in **Phase 3 of an 8-phase AI engineering course**. Here's what I've covered so far:
-
-- Phase 1: LLM Basics & Prompting ✅
-- Phase 2: Structured Outputs & Tool Calling ✅
-- Phase 3: **Memory Fundamentals** ← I just finished this
-- Phase 4: Agent Loops (coming next)
-- Phase 5: Advanced Retrieval
-- Phase 6: Multi-Agent Systems
-- Phase 7: Production Deployment
-- Phase 8: Advanced Orchestration
-
